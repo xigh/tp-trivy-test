@@ -1,0 +1,4 @@
+node_modules/
+trivy-report.json
+trivy-report.sarif
+*.log
